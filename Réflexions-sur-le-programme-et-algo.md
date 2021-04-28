@@ -24,13 +24,13 @@ Quitter le jeu : possible à tout moment
 
 
 ## Architecture du code
-- Classe Guerrier : 3 constructeurs : 
-** sans paramètres
-** avec nom
-** nom/image/niveau de vie/force d'attaque
+* Classe Guerrier : 3 constructeurs : 
+* * sans paramètres
+* * avec nom
+* *  nom/image/niveau de vie/force d'attaque
 
-- Classe Magicien : 3 constructeurs : 
-** sans paramètres
+* Classe Magicien : 3 constructeurs : 
+* * sans paramètres
 ** avec nom
 ** nom/image/niveau de vie/force d'attaque
 
